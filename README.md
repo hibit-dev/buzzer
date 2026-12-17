@@ -5,6 +5,7 @@ Buzzer is used to generate sound, beep or even melody of a song. It can be found
 │  ├ buzzer  
 │  ├ games  
 │  │  ├ assassins_creed_ezios_family  
+│  │  ├ battlefield  
 │  │  ├ doom  
 │  │  ├ halo2  
 │  │  ├ karateka  
